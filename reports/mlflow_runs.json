@@ -1,0 +1,11 @@
+{
+  "experiment": "RetainIQ churn experiments",
+  "run_ids": {
+    "dummy_prior": "14e49a856c39494bab562cfd5806edf3",
+    "logistic_regression": "3effefe59f9d4f8bb899b08595bb1c31",
+    "decision_tree": "01bda15fbf5e444081cd00bfe1135ba4",
+    "random_forest": "4b0aa60a636749ddae938638a729288b",
+    "hist_gradient_boosting": "84b7fc9c77aa47c5b2be136ffa970959"
+  },
+  "note": "Local execution; recreate tracking store by running python -m src.track."
+}

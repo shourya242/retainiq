@@ -1,0 +1,87 @@
+{
+  "rows": 3150,
+  "columns": 14,
+  "missing_cells": 0,
+  "exact_duplicate_candidates": 300,
+  "unique_model_input_profiles": 2785,
+  "churn_count": 495,
+  "churn_rate": 0.15714285714285714,
+  "complaint_churn_association": {
+    "chi_square": 891.7031179158027,
+    "p_value": 6.244137158153116e-196,
+    "degrees_of_freedom": 1,
+    "caution": "Exploratory association only. Independence is not verified, duplicate profiles exist, and this is not causal evidence."
+  },
+  "sql": {
+    "complaints": [
+      {
+        "complains": 0,
+        "customers": 2909,
+        "churned": 295,
+        "churn_pct": 10.14
+      },
+      {
+        "complains": 1,
+        "customers": 241,
+        "churned": 200,
+        "churn_pct": 82.99
+      }
+    ],
+    "tariff": [
+      {
+        "tariff_plan": 1,
+        "customers": 2905,
+        "churned": 489,
+        "churn_pct": 16.83
+      },
+      {
+        "tariff_plan": 2,
+        "customers": 245,
+        "churned": 6,
+        "churn_pct": 2.45
+      }
+    ],
+    "tenure": [
+      {
+        "tenure_band": "Under 12",
+        "customers": 121,
+        "churned": 50,
+        "churn_pct": 41.32
+      },
+      {
+        "tenure_band": "12\u201323",
+        "customers": 339,
+        "churned": 13,
+        "churn_pct": 3.83
+      },
+      {
+        "tenure_band": "24\u201335",
+        "customers": 1213,
+        "churned": 226,
+        "churn_pct": 18.63
+      },
+      {
+        "tenure_band": "36+",
+        "customers": 1477,
+        "churned": 206,
+        "churn_pct": 13.95
+      }
+    ],
+    "usage": [
+      {
+        "churn": 0,
+        "customers": 2655,
+        "avg_call_seconds": 5014.22,
+        "avg_sms": 83.87,
+        "avg_value_score": 535.51
+      },
+      {
+        "churn": 1,
+        "customers": 495,
+        "avg_call_seconds": 1566.63,
+        "avg_sms": 15.8,
+        "avg_value_score": 124.81
+      }
+    ]
+  }
+}
