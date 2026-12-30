@@ -1,0 +1,8 @@
+* text=auto
+data/*.csv -text whitespace=cr-at-eol
+artifacts/*.csv -text
+artifacts/*.json -text
+reports/eda.json -text
+*.ipynb text eol=lf
+*.joblib binary
+*.png binary
