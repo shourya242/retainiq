@@ -1,0 +1,244 @@
+{
+  "bootstrap_replicates": 500,
+  "holdout_groups": 555,
+  "intervals": {
+    "average_precision": {
+      "low": 0.8984608632193204,
+      "high": 0.9754055180899571
+    },
+    "roc_auc": {
+      "low": 0.9762842363576872,
+      "high": 0.9949567439939451
+    },
+    "recall": {
+      "low": 0.9,
+      "high": 0.98953125
+    },
+    "precision": {
+      "low": 0.6105607966457023,
+      "high": 0.7689580941446613
+    }
+  },
+  "calibration": [
+    {
+      "bin": "0.0\u20130.1",
+      "mean_score": 0.007322019880168808,
+      "observed_churn": 0.008264462809917356,
+      "rows": 484
+    },
+    {
+      "bin": "0.1\u20130.2",
+      "mean_score": 0.149100480091541,
+      "observed_churn": 0.09523809523809523,
+      "rows": 21
+    },
+    {
+      "bin": "0.2\u20130.3",
+      "mean_score": 0.23417962492928746,
+      "observed_churn": 0.08333333333333333,
+      "rows": 12
+    },
+    {
+      "bin": "0.3\u20130.4",
+      "mean_score": 0.3406358554366183,
+      "observed_churn": 0.4444444444444444,
+      "rows": 9
+    },
+    {
+      "bin": "0.4\u20130.5",
+      "mean_score": 0.48763742749203143,
+      "observed_churn": 0.5,
+      "rows": 20
+    },
+    {
+      "bin": "0.5\u20130.6",
+      "mean_score": 0.523199432835409,
+      "observed_churn": 0.5454545454545454,
+      "rows": 11
+    },
+    {
+      "bin": "0.6\u20130.7",
+      "mean_score": 0.6714752188019184,
+      "observed_churn": 0.75,
+      "rows": 4
+    },
+    {
+      "bin": "0.7\u20130.8",
+      "mean_score": 0.7258080278069764,
+      "observed_churn": 0.7142857142857143,
+      "rows": 7
+    },
+    {
+      "bin": "0.8\u20130.9",
+      "mean_score": 0.8277380053459747,
+      "observed_churn": 0.8,
+      "rows": 5
+    },
+    {
+      "bin": "0.9\u20131.0",
+      "mean_score": 0.9857552729381496,
+      "observed_churn": 1.0,
+      "rows": 62
+    }
+  ],
+  "workload": [
+    {
+      "threshold": 0.05,
+      "flagged_share": 0.24254473161033796,
+      "precision": 0.6147540983606558,
+      "recall": 0.9517766497461929
+    },
+    {
+      "threshold": 0.1,
+      "flagged_share": 0.21153081510934393,
+      "precision": 0.6842105263157895,
+      "recall": 0.9238578680203046
+    },
+    {
+      "threshold": 0.13999999999999999,
+      "flagged_share": 0.1996023856858847,
+      "precision": 0.7231075697211156,
+      "recall": 0.9213197969543148
+    },
+    {
+      "threshold": 0.15,
+      "flagged_share": 0.19681908548707752,
+      "precision": 0.7272727272727273,
+      "recall": 0.9137055837563451
+    },
+    {
+      "threshold": 0.2,
+      "flagged_share": 0.18608349900596421,
+      "precision": 0.7606837606837606,
+      "recall": 0.9035532994923858
+    },
+    {
+      "threshold": 0.25,
+      "flagged_share": 0.18091451292246521,
+      "precision": 0.7670329670329671,
+      "recall": 0.8857868020304569
+    },
+    {
+      "threshold": 0.3,
+      "flagged_share": 0.17335984095427434,
+      "precision": 0.7798165137614679,
+      "recall": 0.8629441624365483
+    },
+    {
+      "threshold": 0.35,
+      "flagged_share": 0.16779324055666003,
+      "precision": 0.7867298578199052,
+      "recall": 0.8426395939086294
+    },
+    {
+      "threshold": 0.4,
+      "flagged_share": 0.16302186878727634,
+      "precision": 0.7951219512195122,
+      "recall": 0.8274111675126904
+    },
+    {
+      "threshold": 0.45,
+      "flagged_share": 0.1562624254473161,
+      "precision": 0.806615776081425,
+      "recall": 0.8045685279187818
+    },
+    {
+      "threshold": 0.5,
+      "flagged_share": 0.13876739562624255,
+      "precision": 0.839541547277937,
+      "recall": 0.7436548223350253
+    },
+    {
+      "threshold": 0.55,
+      "flagged_share": 0.12087475149105367,
+      "precision": 0.8914473684210527,
+      "recall": 0.6878172588832487
+    },
+    {
+      "threshold": 0.6,
+      "flagged_share": 0.1172962226640159,
+      "precision": 0.9016949152542373,
+      "recall": 0.6751269035532995
+    },
+    {
+      "threshold": 0.65,
+      "flagged_share": 0.11411530815109344,
+      "precision": 0.9094076655052264,
+      "recall": 0.6624365482233503
+    },
+    {
+      "threshold": 0.7,
+      "flagged_share": 0.11053677932405567,
+      "precision": 0.9172661870503597,
+      "recall": 0.6472081218274112
+    },
+    {
+      "threshold": 0.75,
+      "flagged_share": 0.10536779324055666,
+      "precision": 0.9320754716981132,
+      "recall": 0.6269035532994924
+    },
+    {
+      "threshold": 0.8,
+      "flagged_share": 0.09701789264413518,
+      "precision": 0.9549180327868853,
+      "recall": 0.5913705583756346
+    },
+    {
+      "threshold": 0.85,
+      "flagged_share": 0.09105367793240557,
+      "precision": 0.9519650655021834,
+      "recall": 0.5532994923857868
+    },
+    {
+      "threshold": 0.9,
+      "flagged_share": 0.08429423459244532,
+      "precision": 0.9764150943396226,
+      "recall": 0.5253807106598984
+    },
+    {
+      "threshold": 0.95,
+      "flagged_share": 0.073558648111332,
+      "precision": 0.9891891891891892,
+      "recall": 0.46446700507614214
+    }
+  ],
+  "cohorts": [
+    {
+      "feature": "tariff_plan",
+      "value": 1,
+      "rows": 590,
+      "positives": 101,
+      "flagged": 140,
+      "recall": 0.9504950495049505,
+      "precision": 0.6857142857142857
+    },
+    {
+      "feature": "tariff_plan",
+      "value": 2,
+      "rows": 45,
+      "positives": 0,
+      "flagged": 0,
+      "recall": null,
+      "precision": null
+    },
+    {
+      "feature": "complains",
+      "value": 0,
+      "rows": 577,
+      "positives": 49,
+      "flagged": 88,
+      "recall": 0.8979591836734694,
+      "precision": 0.5
+    },
+    {
+      "feature": "complains",
+      "value": 1,
+      "rows": 58,
+      "positives": 52,
+      "flagged": 52,
+      "recall": 1.0,
+      "precision": 1.0
+    }
+  ]
+}

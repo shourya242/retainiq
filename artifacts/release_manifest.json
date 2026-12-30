@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "sha256": {
+    "data/Customer Churn.csv": "90d5fb6bd1630cd4de4b4d28fcf8b4cb92a8f6ab7484605b0799d47386f7dbe1",
+    "artifacts/model.joblib": "d544b52a780f1e8d183bea55d51dbcd79ae958357b9276982ba787a0e282fc90",
+    "artifacts/metrics.json": "e932fe71f1f29a18e65f58cd87d428f7a5a032446615c9e1d128caf604a26e07",
+    "artifacts/feature_importance.csv": "d72118a86a0675cb212fd14bc5f392b38c09d6dd01f83d8337dca8c6c7e1f4fb",
+    "artifacts/shap_importance.csv": "642118db59a6f694241fe5af354c194a10dae0bb744d10c19f5a39212556de30",
+    "artifacts/holdout_predictions.csv": "10b67270f30e4d5b26faec84c6eabbbe72d704c010f1d5e94d885dbeb0d91264",
+    "artifacts/train_oof_predictions.csv": "68463df0656999b225ff8dc35d4afdc514b3a5aa79b02e754e7e445e49aa6ebd",
+    "artifacts/evaluation.json": "dbe977539a9b17e95f23e326b103a791c91b9df157b598cf959affee4d3ffa3a",
+    "reports/eda.json": "7cbbe095f74ee1c6cfba51e5ea6eadc3f4d5aa48c7b4eb29983c3507e6084c19"
+  }
+}

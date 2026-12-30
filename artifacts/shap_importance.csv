@@ -1,0 +1,13 @@
+feature,mean_abs_shap
+seconds_of_use,1.060011100370357
+frequency_of_use,0.8284976367335306
+complains,0.8065714965766889
+frequency_of_sms,0.7031166187459007
+charge_amount,0.6651019064346393
+subscription_length,0.5672323494124828
+seconds_per_call,0.5662293701280402
+failure_per_call,0.48712148545954775
+call_failure,0.27495255059060675
+distinct_called_numbers,0.20895145714977442
+sms_per_call,0.19216571612501548
+tariff_plan,0.0
